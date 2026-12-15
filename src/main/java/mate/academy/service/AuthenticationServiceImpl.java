@@ -10,7 +10,7 @@ public class AuthenticationServiceImpl implements AuthenticationService {
 
     @Override
     public User login(String login, String password) throws AuthenticationException {
-        logger.info("method login was called");
+        logger.info("method login was called for login {}", login);
 
         User user = findByLogin(login);
         if (!user.getPassword().equals(password)) {
